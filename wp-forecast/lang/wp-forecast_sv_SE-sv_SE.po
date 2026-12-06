@@ -1,22 +1,22 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Swedish translation of wp-forecast.
+# Copyright (C) 2026 the wp-forecast translators
+# This file is distributed under the same license as the wp-forecast package.
+# Niclas Andersson and contributors, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: wp-forecast swedish translation\n"
-"Report-Msgid-Bugs-To: \n"
+"Project-Id-Version: wp-forecast 10.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wp-forecast/\n"
 "POT-Creation-Date: 2025-01-05 08:53+0100\n"
-"PO-Revision-Date: 2010-04-14 07:00+0100\n"
-"Last-Translator: Hans Matzen <webmaster ät tuxlog dot  de>\n"
-"Language-Team: HÃ¥kan CarlstrÃ¶m\n"
-"Language: \n"
+"PO-Revision-Date: 2026-12-06 09:55+0100\n"
+"Last-Translator: tuxlog <webmaster@tuxlog.de>\n"
+"Language-Team: Swedish\n"
+"Language: sv_SE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Poedit-Language: Swedish\n"
-"X-Poedit-Country: SWEDEN\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.6\n"
 
 #: class-wpf-widget.php:97 class-wpfuvwidget.php:106 wp-forecast-admin.php:278
 msgid "Title:"
@@ -24,15 +24,15 @@ msgstr "Titel:"
 
 #: class-wpf-widget.php:101 class-wpfuvwidget.php:110 wp-forecast-admin.php:436
 msgid "Available widgets"
-msgstr "Tillg&auml;ngliga widgets"
+msgstr "Tillgängliga widgetar"
 
 #: class-wpfuvwidget.php:131
 msgid "Show UV graph:"
-msgstr ""
+msgstr "Visa UV-graf:"
 
 #: class-wpfuvwidget.php:136
 msgid "Show safe exposure time:"
-msgstr ""
+msgstr "Visa säker exponeringstid:"
 
 #: class-wpfuvwidget.php:247 wp-forecast-show.php:163
 msgid "time"
@@ -40,19 +40,19 @@ msgstr "tid"
 
 #: class-wpfuvwidget.php:292
 msgid "Current UV-Index"
-msgstr ""
+msgstr "Aktuellt UV-index"
 
 #: class-wpfuvwidget.php:296
 msgid "Max. UV-Index"
-msgstr ""
+msgstr "Högsta UV-index"
 
 #: class-wpfuvwidget.php:300 wp-forecast-show.php:314
 msgid "Ozone"
-msgstr ""
+msgstr "Ozon"
 
 #: class-wpfuvwidget.php:310 class-wpfuvwidget.php:312
 msgid "Safe Exposure Time for Skin Type"
-msgstr ""
+msgstr "Säker exponeringstid för hudtyp"
 
 #: func-openmeteo.php:178
 msgid "Rain"
@@ -60,27 +60,23 @@ msgstr "Regn"
 
 #: func-openmeteo.php:182 func-openweathermap.php:956
 msgid "Snow"
-msgstr "Sn&ouml;"
+msgstr "Snö"
 
 #: func-openmeteo.php:465 func-openmeteo.php:550 func-openweathermap.php:1026
-#, fuzzy
 msgid "Clear sky"
 msgstr "Klart"
 
 #: func-openmeteo.php:468
-#, fuzzy
 msgid "Mainly clear"
 msgstr "Mestadels klart"
 
 #: func-openmeteo.php:471
-#, fuzzy
 msgid "Partly cloudy"
-msgstr "Delvis molnigt"
+msgstr "Halvklart"
 
 #: func-openmeteo.php:474
-#, fuzzy
 msgid "Overcast"
-msgstr "Prognos"
+msgstr "Mulet"
 
 #: func-openmeteo.php:477 func-openweathermap.php:1003
 msgid "Fog"
@@ -88,334 +84,287 @@ msgstr "Dimma"
 
 #: func-openmeteo.php:480
 msgid "Rime fog"
-msgstr ""
+msgstr "Rimfrostdimma"
 
 #: func-openmeteo.php:483 func-openweathermap.php:886
-#, fuzzy
 msgid "Light drizzle"
-msgstr "Underkylt duggregn"
+msgstr "Lätt duggregn"
 
 #: func-openmeteo.php:486
-#, fuzzy
 msgid "Moderate drizzle"
-msgstr "Underkylt duggregn"
+msgstr "Måttligt duggregn"
 
 #: func-openmeteo.php:489
-#, fuzzy
 msgid "Dense drizzle"
-msgstr "Underkylt duggregn"
+msgstr "Tätt duggregn"
 
 #: func-openmeteo.php:492
-#, fuzzy
 msgid "Light freezing drizzle"
-msgstr "Underkylt duggregn"
+msgstr "Lätt underkylt duggregn"
 
 #: func-openmeteo.php:495
-#, fuzzy
 msgid "Dense freezing drizzle"
-msgstr "Risk f&ouml;r underkylt duggregn"
+msgstr "Tätt underkylt duggregn"
 
 #: func-openmeteo.php:498
-#, fuzzy
 msgid "Slight rain"
-msgstr "L&auml;tt sn&oul;fall"
+msgstr "Lätt regn"
 
 #: func-openmeteo.php:501 func-openweathermap.php:921
-#, fuzzy
 msgid "Moderate rain"
-msgstr "Risk f&ouml;r regnskurar"
+msgstr "Måttligt regn"
 
 #: func-openmeteo.php:504 func-openweathermap.php:924
-#, fuzzy
 msgid "Heavy rain"
 msgstr "Kraftigt regn"
 
 #: func-openmeteo.php:507
-#, fuzzy
 msgid "Light freezing rain"
-msgstr "Underkylt regn"
+msgstr "Lätt underkylt regn"
 
 #: func-openmeteo.php:510
-#, fuzzy
 msgid "Heavy freezing rain"
-msgstr "Risk f&ouml;r underkylt regn"
+msgstr "Kraftigt underkylt regn"
 
 #: func-openmeteo.php:513
-#, fuzzy
 msgid "Slight snow fall"
-msgstr "L&auml;tt sn&oul;fall"
+msgstr "Lätt snöfall"
 
 #: func-openmeteo.php:516
-#, fuzzy
 msgid "Moderate snow fall"
-msgstr "Kraftigt sn&ouml;fall"
+msgstr "Måttligt snöfall"
 
 #: func-openmeteo.php:519
-#, fuzzy
 msgid "Heavy snow fall"
-msgstr "Kraftigt sn&ouml;fall"
+msgstr "Kraftigt snöfall"
 
 #: func-openmeteo.php:522
-#, fuzzy
 msgid "Snow grains"
-msgstr "Sn&ouml;fall"
+msgstr "Kornsnö"
 
 #: func-openmeteo.php:525
-#, fuzzy
 msgid "Slight rain showers"
-msgstr "Regnskurar"
+msgstr "Lätta regnskurar"
 
 #: func-openmeteo.php:528
-#, fuzzy
 msgid "Moderate rain showers"
-msgstr "Risk f&ouml;r regnskurar"
-
-#: func-openmeteo.php:531
-#, fuzzy
-msgid "Violent rain showers"
 msgstr "Regnskurar"
 
+#: func-openmeteo.php:531
+msgid "Violent rain showers"
+msgstr "Kraftiga regnskurar"
+
 #: func-openmeteo.php:534
-#, fuzzy
 msgid "Slight snow showers"
-msgstr "Sn&ouml;fall"
+msgstr "Lätta snöbyar"
 
 #: func-openmeteo.php:537
-#, fuzzy
 msgid "Heavy snow showers"
-msgstr "Sn&ouml;fall"
+msgstr "Kraftiga snöbyar"
 
 #: func-openmeteo.php:540 func-openweathermap.php:863
-#, fuzzy
 msgid "Thunderstorm"
-msgstr "&Aring;ska"
+msgstr "Åskväder"
 
 #: func-openmeteo.php:543
 msgid "Thunderstorm with light hail"
-msgstr ""
+msgstr "Åskväder med lätt hagel"
 
 #: func-openmeteo.php:546
 msgid "Thunderstorm with heavy hail"
-msgstr ""
+msgstr "Åskväder med kraftigt hagel"
 
 #: func-openweathermap.php:846
 msgid "clear sky"
-msgstr ""
+msgstr "klart"
 
 #: func-openweathermap.php:851
 msgid "Thunderstorm with light rain"
-msgstr ""
+msgstr "Åskväder med lätt regn"
 
 #: func-openweathermap.php:854
-#, fuzzy
 msgid "Thunderstorm with rain"
-msgstr "&Aring;ska"
+msgstr "Åskväder med regn"
 
 #: func-openweathermap.php:857
 msgid "Thunderstorm with heavy rain"
-msgstr ""
+msgstr "Åskväder med kraftigt regn"
 
 #: func-openweathermap.php:860
-#, fuzzy
 msgid "Light thunderstorm"
-msgstr "&Aring;ska"
+msgstr "Lätt åskväder"
 
 #: func-openweathermap.php:866
-#, fuzzy
 msgid "Heavy thunderstorm"
-msgstr "&Aring;ska"
+msgstr "Kraftigt åskväder"
 
 #: func-openweathermap.php:869
-#, fuzzy
 msgid "Ragged thunderstorm"
-msgstr "&Aring;ska"
+msgstr "Upprivet åskväder"
 
 #: func-openweathermap.php:872
 msgid "Thunderstorm with light drizzle"
-msgstr ""
+msgstr "Åskväder med lätt duggregn"
 
 #: func-openweathermap.php:875
-#, fuzzy
 msgid "Thunderstorm with drizzle"
-msgstr "&Aring;ska"
+msgstr "Åskväder med duggregn"
 
 #: func-openweathermap.php:878
 msgid "Thunderstorm with heavy drizzle"
-msgstr ""
+msgstr "Åskväder med kraftigt duggregn"
 
 #: func-openweathermap.php:889
 msgid "Drizzle"
 msgstr "Duggregn"
 
 #: func-openweathermap.php:892
-#, fuzzy
 msgid "Heavy drizzle"
-msgstr "Underkylt duggregn"
+msgstr "Kraftigt duggregn"
 
 #: func-openweathermap.php:895
-#, fuzzy
 msgid "Light drizzle rain"
-msgstr "Underkylt duggregn"
+msgstr "Lätt duggregn"
 
 #: func-openweathermap.php:898
-#, fuzzy
 msgid "Drizzle rain"
 msgstr "Duggregn"
 
 #: func-openweathermap.php:901
-#, fuzzy
 msgid "Heavy drizzle rain"
-msgstr "Risk f&ouml;r underkylt regn"
+msgstr "Kraftigt duggregn"
 
 #: func-openweathermap.php:904
 msgid "Shower rain and drizzle"
-msgstr ""
+msgstr "Skurar med regn och duggregn"
 
 #: func-openweathermap.php:907
-#, fuzzy
 msgid "Heavy shower rain and drizzle"
-msgstr "Kraftigt regn"
+msgstr "Kraftiga skurar med regn och duggregn"
 
 #: func-openweathermap.php:910
-#, fuzzy
 msgid "Shower drizzle"
-msgstr "Underkylt duggregn"
+msgstr "Duggregnskurar"
 
 #: func-openweathermap.php:918
-#, fuzzy
 msgid "Light rain"
-msgstr "L&auml;tt sn&oul;fall"
+msgstr "Lätt regn"
 
 #: func-openweathermap.php:927
-#, fuzzy
 msgid "Very heavy rain"
-msgstr "Kraftigt regn"
+msgstr "Mycket kraftigt regn"
 
 #: func-openweathermap.php:930
 msgid "Extreme rain"
-msgstr ""
+msgstr "Extremt kraftigt regn"
 
 #: func-openweathermap.php:933
-#, fuzzy
 msgid "Freezing rain"
 msgstr "Underkylt regn"
 
 #: func-openweathermap.php:936
-#, fuzzy
 msgid "Light shower rain"
-msgstr "L&auml;tt sn&oul;fall"
+msgstr "Lätta regnskurar"
 
 #: func-openweathermap.php:939
-#, fuzzy
 msgid "Shower rain"
-msgstr "Kraftigt regn"
+msgstr "Regnskurar"
 
 #: func-openweathermap.php:942
-#, fuzzy
 msgid "Heavy shower rain"
-msgstr "Kraftigt regn"
+msgstr "Kraftiga regnskurar"
 
 #: func-openweathermap.php:945
 msgid "Ragged shower rain"
-msgstr ""
+msgstr "Upprivna regnskurar"
 
 #: func-openweathermap.php:953
-#, fuzzy
 msgid "Light snow"
-msgstr "L&auml;tt sn&oul;fall"
+msgstr "Lätt snöfall"
 
 #: func-openweathermap.php:959
-#, fuzzy
 msgid "Heavy snow"
-msgstr "Kraftigt sn&ouml;fall"
+msgstr "Kraftigt snöfall"
 
 #: func-openweathermap.php:962
 msgid "Sleet"
-msgstr "Sn&ouml;blandat regn"
+msgstr "Snöblandat regn"
 
 #: func-openweathermap.php:965
-#, fuzzy
 msgid "Light shower sleet"
-msgstr "L&auml;tt sn&oul;fall"
+msgstr "Lätta skurar av snöblandat regn"
 
 #: func-openweathermap.php:968
 msgid "Shower sleet"
-msgstr ""
+msgstr "Skurar av snöblandat regn"
 
 #: func-openweathermap.php:971
-#, fuzzy
 msgid "Light rain and snow"
-msgstr "Regnskurar"
+msgstr "Lätt snöblandat regn"
 
 #: func-openweathermap.php:974
 msgid "Rain and snow"
-msgstr ""
+msgstr "Snöblandat regn"
 
 #: func-openweathermap.php:977
-#, fuzzy
 msgid "Light shower snow"
-msgstr "Sn&ouml;fall"
+msgstr "Lätta snöbyar"
 
 #: func-openweathermap.php:980
-#, fuzzy
 msgid "Shower snow"
-msgstr "Regnskurar"
+msgstr "Snöbyar"
 
 #: func-openweathermap.php:983
-#, fuzzy
 msgid "Heavy shower snow"
-msgstr "Sn&ouml;fall"
+msgstr "Kraftiga snöbyar"
 
 #: func-openweathermap.php:991
 msgid "Mist"
-msgstr ""
+msgstr "Dis"
 
 #: func-openweathermap.php:994
 msgid "Smoke"
-msgstr ""
+msgstr "Rök"
 
 #: func-openweathermap.php:997
 msgid "Haze"
-msgstr ""
+msgstr "Dis"
 
 #: func-openweathermap.php:1000 func-openweathermap.php:1009
 msgid "Dust"
-msgstr ""
+msgstr "Damm"
 
 #: func-openweathermap.php:1006
 msgid "Sand"
-msgstr ""
+msgstr "Sand"
 
 #: func-openweathermap.php:1012
 msgid "Ash"
-msgstr ""
+msgstr "Aska"
 
 #: func-openweathermap.php:1015
 msgid "Squalls"
-msgstr ""
+msgstr "Vindbyar"
 
 #: func-openweathermap.php:1018
 msgid "Tornado"
-msgstr ""
+msgstr "Tromb"
 
 #: func-openweathermap.php:1029
 msgid "Few clouds"
-msgstr ""
+msgstr "Lätta moln"
 
 #: func-openweathermap.php:1032
-#, fuzzy
 msgid "Scattered clouds"
-msgstr "Spridda skurar"
+msgstr "Spridda moln"
 
 #: func-openweathermap.php:1035
-#, fuzzy
 msgid "Broken clouds"
-msgstr "…kande molnighet"
+msgstr "Molnigt"
 
 #: func-openweathermap.php:1038
-#, fuzzy
 msgid "Overcast clouds"
-msgstr "Prognos"
+msgstr "Mulet"
 
 #: funclib.php:630
 msgid ""
@@ -427,87 +376,86 @@ msgid ""
 "\t\t\tAll your Accuweather Widgets have been set to Open-Meteo to avoid "
 "errors on your website. Please check if all settings are correct."
 msgstr ""
+"Sedan den 10 september 2023 verkar Accuweather ha slutat erbjuda sitt "
+"kostnadsfria API. Byt i stället till OpenWeatherMap eller Open-Meteo. För "
+"att använda OpenWeatherMap.org behöver du en personlig API-nyckel och måste "
+"registrera dig på deras webbplats. Alla dina Accuweather-widgetar har "
+"ställts om till Open-Meteo för att undvika fel på webbplatsen. Kontrollera "
+"att inställningarna stämmer."
 
 #: shortcodes.php:54
 msgid "wp-forecast shortcode: This browser does not support iframes."
-msgstr ""
-"wp-forecast shortcode: Denna webl&auml;sare saknar st&ouml;d f&ouml;r "
-"iframes."
+msgstr "wp-forecast-kortkod: Den här webbläsaren stöder inte iframe-ramar."
 
 #: wp-forecast-admin.php:95
-#, fuzzy
 msgid "Searchresults"
-msgstr "S&ouml;kresultat"
+msgstr "Sökresultat"
 
 #: wp-forecast-admin.php:98
 msgid "Please enter a non empty searchstring"
-msgstr ""
+msgstr "Ange en sökterm."
 
 #: wp-forecast-admin.php:100
-#, fuzzy
 msgid "Please select a location"
-msgstr "V&auml;lj stad och tryck spara plats."
+msgstr "Välj en plats"
 
 #: wp-forecast-admin.php:108
 msgid "Open-Meteo Hits"
-msgstr ""
+msgstr "Träffar från Open-Meteo"
 
 #: wp-forecast-admin.php:209 wp-forecast-admin.php:218
 msgid "You have to set the API-Key to test OpenWeatherMap."
-msgstr ""
+msgstr "Du måste ange API-nyckeln för att testa OpenWeatherMap."
 
 #: wp-forecast-admin.php:282
 msgid "widget_hint"
 msgstr ""
-"F&ouml;r att konfigurera wp-forecast widgetarna,<br /> g&aring; till "
-"Inst&auml;llningar / WP-Forecast."
+"För att ställa in wp-forecast-widgetarna går du till inställningssidan under "
+"Inställningar / WP-Forecast."
 
 #: wp-forecast-admin.php:384
 msgid "Global Settings"
-msgstr ""
+msgstr "Globala inställningar"
 
 #: wp-forecast-admin.php:387
 msgid "How many wp-forecast widgets would you like?"
-msgstr "Hur m&aring;nga wp-forecast widgets vill du ha?"
+msgstr "Hur många wp-forecast-widgetar vill du använda?"
 
 #: wp-forecast-admin.php:400
 msgid "Delete options during plugin deactivation?"
-msgstr "Radera inst&auml;llningar vid inaktivering av plugin?"
+msgstr "Ta bort inställningarna när tillägget inaktiveras?"
 
 #: wp-forecast-admin.php:409
 msgid "API key to use location from ipstack.com "
-msgstr ""
+msgstr "API-nyckel för att hämta plats från ipstack.com "
 
 #: wp-forecast-admin.php:414
 msgid "Do not load default CSS"
-msgstr ""
+msgstr "Ladda inte standard-CSS"
 
 #: wp-forecast-admin.php:424
-#, fuzzy
 msgid "Update global options"
-msgstr "Spara inst&auml;llningar"
+msgstr "Spara globala inställningar"
 
 #: wp-forecast-admin.php:430
 msgid "Check connection to Weatherprovider"
-msgstr "Kontrollera anslutning till v&auml;dertj&auml;nst"
+msgstr "Kontrollera anslutningen till vädertjänsten"
 
 #: wp-forecast-admin.php:460
 msgid "Select widget"
-msgstr "V&auml;lj widget"
+msgstr "Välj widget"
 
 #: wp-forecast-admin.php:717
 msgid "Settings successfully updated"
-msgstr "Inst&auml;llningar sparade"
+msgstr "Inställningarna har sparats"
 
 #: wp-forecast-admin.php:719
 msgid "You have to change a field to update settings."
-msgstr ""
-"Du m&aring;ste &auml;ndra ett f&auml;lt f&ouml;r att spara inst&auml;"
-"llningarna."
+msgstr "Du måste ändra minst ett fält för att spara inställningarna."
 
 #: wp-forecast-admin.php:747
 msgid "WP-Forecast Setup"
-msgstr "WP-Forecast Inst&auml;llningar"
+msgstr "Inställningar för WP-Forecast"
 
 #: wp-forecast-admin.php:755
 msgid ""
@@ -515,45 +463,45 @@ msgid ""
 "FreeAPI or OneCall API v3. If you use OpenWeatherMap v3 please check if your "
 "plan includes the OneCall API."
 msgstr ""
+"wp-forecast stöder det kostnadsfria API:et från Open-Meteo, OpenWeatherMap "
+"v2.5 FreeAPI och OneCall API v3. Om du använder OpenWeatherMap v3 ska du "
+"kontrollera att ditt abonnemang inkluderar OneCall API."
 
 #: wp-forecast-admin.php:756
 msgid "Weatherservice"
-msgstr "V&auml;dertj&auml;nst"
+msgstr "Vädertjänst"
 
 #: wp-forecast-admin.php:763
-#, fuzzy
 msgid "OpenWeathermap"
-msgstr "V&auml;dret"
+msgstr "OpenWeatherMap"
 
 #: wp-forecast-admin.php:769
-#, fuzzy
 msgid "OpenWeatherMap v3"
-msgstr "V&auml;dret"
+msgstr "OpenWeatherMap v3"
 
 #: wp-forecast-admin.php:776
 msgid "Open-Meteo"
-msgstr ""
+msgstr "Open-Meteo"
 
 #: wp-forecast-admin.php:779
 msgid "API-Key"
-msgstr ""
+msgstr "API-nyckel"
 
 #: wp-forecast-admin.php:783
 msgid "Location"
 msgstr "Plats"
 
 #: wp-forecast-admin.php:798
-#, fuzzy
 msgid "Use visitors location"
-msgstr "Spara plats"
+msgstr "Använd besökarens plats"
 
 #: wp-forecast-admin.php:801
 msgid "Latitude"
-msgstr ""
+msgstr "Latitud"
 
 #: wp-forecast-admin.php:805
 msgid "Longitude"
-msgstr ""
+msgstr "Longitud"
 
 #: wp-forecast-admin.php:809
 msgid "Locationname"
@@ -561,44 +509,43 @@ msgstr "Platsnamn"
 
 #: wp-forecast-admin.php:811
 msgid "Refresh cache after"
-msgstr "F&ouml;rnya cache efter"
+msgstr "Förnya cachen efter"
 
 #: wp-forecast-admin.php:813
 msgid "secs."
-msgstr "sekunder"
+msgstr "sek."
 
 #: wp-forecast-admin.php:819
 msgid "Use metric units"
-msgstr "Anv&auml;nd metriska enheter"
+msgstr "Använd metriska enheter"
 
 #: wp-forecast-admin.php:828
 msgid "Use current time"
-msgstr "Anv&auml;nd nuvarande tid"
+msgstr "Använd aktuell tid"
 
 #: wp-forecast-admin.php:829
 msgid "Time-Offset"
-msgstr "Tidsf&ouml;rskjutning"
+msgstr "Tidsförskjutning"
 
 #: wp-forecast-admin.php:830
-#, fuzzy
 msgid "minutes"
 msgstr "minuter"
 
 #: wp-forecast-admin.php:833
 msgid "Windspeed-Unit"
-msgstr "Enhet f&ouml;r vindhastighet"
+msgstr "Enhet för vindhastighet"
 
 #: wp-forecast-admin.php:839
 msgid "Meter/Second (m/s)"
-msgstr "Meter/Sekund (m/s)"
+msgstr "Meter/sekund (m/s)"
 
 #: wp-forecast-admin.php:845
 msgid "Kilometer/Hour (km/h)"
-msgstr "Kilometer/Timme (km/h)"
+msgstr "Kilometer/timme (km/h)"
 
 #: wp-forecast-admin.php:851
 msgid "Miles/Hour (mph)"
-msgstr "Miles/Timme (mph)"
+msgstr "Miles/timme (mph)"
 
 #: wp-forecast-admin.php:857
 msgid "Knots (kts)"
@@ -606,51 +553,51 @@ msgstr "Knop (kts)"
 
 #: wp-forecast-admin.php:863
 msgid "Beaufort (bft)"
-msgstr ""
+msgstr "Beaufort (bft)"
 
 #: wp-forecast-admin.php:870
 msgid "Language"
-msgstr "Spr&aring;k"
+msgstr "Språk"
 
 #: wp-forecast-admin.php:894
 msgid "Show forecast as ajax pull-down"
-msgstr "Visa prognos som ajax rullgardin"
+msgstr "Visa prognosen som en utfällbar lista"
 
 #: wp-forecast-admin.php:898
 msgid "First day in pull-down"
-msgstr "F&ouml;rsta dag i rullgardinen"
+msgstr "Första dagen i den utfällbara listan"
 
 #: wp-forecast-admin.php:917
 msgid "Use weatherfont for icons"
-msgstr ""
+msgstr "Använd vädersymboltypsnitt för ikoner"
 
 #: wp-forecast-admin.php:919
 msgid "Choose color for weatherfont icons"
-msgstr ""
+msgstr "Välj färg för vädersymbolerna"
 
 #: wp-forecast-admin.php:928
 msgid "Show wind condition as icon"
-msgstr ""
+msgstr "Visa vinden som ikon"
 
 #: wp-forecast-admin.php:935
 msgid "Use CSS-Sprites for showing icons"
-msgstr ""
+msgstr "Använd CSS-sprites för ikoner"
 
 #: wp-forecast-admin.php:941
 msgid "Display Configuration"
-msgstr "Visningsinst&auml;llningar"
+msgstr "Visningsinställningar"
 
 #: wp-forecast-admin.php:945
 msgid "Current Conditions"
-msgstr "Nuvarande f&ouml;rh&aring;llande"
+msgstr "Aktuellt väder"
 
 #: wp-forecast-admin.php:946
 msgid "Forecast Day"
-msgstr "Prognos dag"
+msgstr "Dagsprognos"
 
 #: wp-forecast-admin.php:947
 msgid "Forecast Night"
-msgstr "Prognos natt"
+msgstr "Nattprognos"
 
 #: wp-forecast-admin.php:950
 msgid "Icon"
@@ -674,11 +621,11 @@ msgstr "Temperatur"
 
 #: wp-forecast-admin.php:1035
 msgid "Realfeel"
-msgstr "Upplevd temperatur"
+msgstr "Känns som"
 
 #: wp-forecast-admin.php:1046 wp-forecast-show.php:249
 msgid "Pressure"
-msgstr "Tryck"
+msgstr "Lufttryck"
 
 #: wp-forecast-admin.php:1057 wp-forecast-show.php:259
 msgid "Humidity"
@@ -694,21 +641,20 @@ msgid "Windgusts"
 msgstr "Vindbyar"
 
 #: wp-forecast-admin.php:1111
-#, fuzzy
 msgid "Precipitation"
-msgstr "Kort beskrivning"
+msgstr "Nederbörd"
 
 #: wp-forecast-admin.php:1133 wp-forecast-show.php:274
 msgid "UV-Index"
-msgstr ""
+msgstr "UV-index"
 
 #: wp-forecast-admin.php:1155 wp-forecast-show.php:294
 msgid "Sunrise"
-msgstr "Soluppg&aring;ng"
+msgstr "Soluppgång"
 
 #: wp-forecast-admin.php:1166 wp-forecast-show.php:299
 msgid "Sunset"
-msgstr "Solnedg&aring;ng"
+msgstr "Solnedgång"
 
 #: wp-forecast-admin.php:1177
 msgid "Copyright"
@@ -716,11 +662,11 @@ msgstr "Copyright"
 
 #: wp-forecast-admin.php:1188
 msgid "Link to Weatherprovider"
-msgstr "L&auml;nk till v&auml;dertj&auml;nst"
+msgstr "Länk till vädertjänsten"
 
 #: wp-forecast-admin.php:1195
 msgid "Open in new Window"
-msgstr "&Ouml;ppna i nytt f&ouml;nster"
+msgstr "Öppna i nytt fönster"
 
 #: wp-forecast-admin.php:1207 wp-forecast-show.php:368
 msgid "Forecast"
@@ -748,43 +694,43 @@ msgstr "Nattetid"
 
 #: wp-forecast-admin.php:1348
 msgid "Use UV-Data from openuv.io"
-msgstr ""
+msgstr "Använd UV-data från openuv.io"
 
 #: wp-forecast-admin.php:1350
 msgid "OpenUV - API-Key"
-msgstr ""
+msgstr "OpenUV – API-nyckel"
 
 #: wp-forecast-admin.php:1358
 msgid "Show UV-Index"
-msgstr ""
+msgstr "Visa UV-index"
 
 #: wp-forecast-admin.php:1365
 msgid "Show max. UV-Index"
-msgstr ""
+msgstr "Visa högsta UV-index"
 
 #: wp-forecast-admin.php:1372
 msgid "Show Ozone"
-msgstr ""
+msgstr "Visa ozon"
 
 #: wp-forecast-admin.php:1379
 msgid "Show alternative UV-icons"
-msgstr ""
+msgstr "Visa alternativa UV-ikoner"
 
 #: wp-forecast-admin.php:1387
 msgid "Update options"
-msgstr "Spara inst&auml;llningar"
+msgstr "Spara inställningar"
 
 #: wp-forecast-admin.php:1410 wp-forecast-admin.php:1413
 msgid "Search location"
-msgstr "Leta efter plats"
+msgstr "Sök plats"
 
 #: wp-forecast-admin.php:1411
 msgid "Searchterm"
-msgstr "S&ouml;kterm"
+msgstr "Sökterm"
 
 #: wp-forecast-admin.php:1415
 msgid "The search will be performed using OpenMeteo location database."
-msgstr ""
+msgstr "Sökningen görs i Open-Meteos platsdatabas."
 
 #: wp-forecast-admin.php:1431
 msgid "Connection-check"
@@ -795,19 +741,20 @@ msgid ""
 "For OpenWeatherMap please enter your API-Key for Widget A before starting "
 "the connection test."
 msgstr ""
+"För OpenWeatherMap måste du ange API-nyckeln för widget A innan du startar "
+"anslutningstestet."
 
 #: wp-forecast-admin.php:1439
-#, fuzzy
 msgid "Select weatherprovider"
-msgstr "V&auml;lj v&auml;dertj&auml;nst"
+msgstr "Välj vädertjänst"
 
 #: wp-forecast-admin.php:1448
 msgid "Start check"
-msgstr "Starta kontroll"
+msgstr "Starta kontrollen"
 
 #: wp-forecast-admin.php:1450
 msgid "Close"
-msgstr "St&auml;ng"
+msgstr "Stäng"
 
 #: wp-forecast-admin.php:1483
 msgid ""
@@ -815,637 +762,725 @@ msgid ""
 "   please use the following ressources. If you are stuck you can \n"
 "   always write an email to"
 msgstr ""
+"Om du vill ha anvisningar eller hjälp med wp-forecast kan du använda "
+"följande källor. Om du kör fast kan du alltid skicka ett e-postmeddelande "
+"till"
 
 #: wp-forecast-admin.php:1492
 msgid "English Manual"
-msgstr ""
+msgstr "Engelsk handbok"
 
 #: wp-forecast-admin.php:1495
 msgid "German Manual"
-msgstr ""
+msgstr "Tysk handbok"
 
 #: wp-forecast-admin.php:1498
-#, fuzzy
 msgid "Checklist for connection test"
-msgstr "Kontrollera anslutning till v&auml;dertj&auml;nst"
+msgstr "Checklista för anslutningstest"
 
 #: wp-forecast-admin.php:1501
 msgid "wp-forecast on WordPress.org"
-msgstr ""
+msgstr "wp-forecast på WordPress.org"
 
 #: wp-forecast-admin.php:1504
-#, fuzzy
 msgid "German wp-forecast Site"
-msgstr "WP-Forecast Inst&auml;llningar"
+msgstr "Tysk wp-forecast-webbplats"
 
 #: wp-forecast-admin.php:1507
 msgid "Using wp-forecast with WPML (german)"
-msgstr ""
+msgstr "Använda wp-forecast med WPML (tyska)"
 
 #: wp-forecast-admin.php:1510
 msgid "Changelog"
-msgstr ""
+msgstr "Ändringslogg"
 
 #: wp-forecast-admin.php:1513
-#, fuzzy
 msgid "Links will open in new Window/Tab."
-msgstr "&Ouml;ppna i nytt f&ouml;nster"
+msgstr "Länkarna öppnas i ett nytt fönster eller en ny flik."
 
 #: wp-forecast-admin.php:1522
-#, fuzzy
 msgid "wp-forecast Help"
-msgstr "WP-Forecast Inst&auml;llningar"
+msgstr "Hjälp för wp-forecast"
 
 #: wp-forecast-show.php:68
-#, fuzzy
 msgid "Locations:"
 msgstr "Platser:"
 
 #: wp-forecast-show.php:98
 msgid "Failure notice from provider"
-msgstr "Felmeddelande frŒn leverant&ouml;ren"
+msgstr "Felmeddelande från vädertjänsten"
 
 #: wp-forecast-show.php:112
 msgid "Sorry, no valid weather data available."
-msgstr "Tyv&auml;rr, ingen giltig v&auml;derdata tillg&auml;nglig."
+msgstr "Tyvärr finns ingen giltig väderdata."
 
 #: wp-forecast-show.php:113
 msgid "Please try again later."
-msgstr "F&ouml;rs&ouml;k senare."
+msgstr "Försök igen senare."
 
 #: wp-forecast-show.php:244
 msgid "Apparent"
-msgstr ""
+msgstr "Känns som"
 
 #: wp-forecast-show.php:264 wp-forecast-show.php:435 wp-forecast-show.php:524
-#, fuzzy
 msgid "Winds"
 msgstr "Vind"
 
 #: wp-forecast-show.php:289 wp-forecast-show.php:449
-#, fuzzy
 msgid "Precip."
-msgstr "Kort beskrivning"
+msgstr "Nederbörd"
 
 #: wp-forecast-show.php:306
 msgid "Current UV index"
-msgstr ""
+msgstr "Aktuellt UV-index"
 
 #: wp-forecast-show.php:310
 msgid "Max. UV index"
-msgstr ""
+msgstr "Högsta UV-index"
 
 #: wp-forecast-show.php:458
 msgid "max. UV index"
-msgstr ""
+msgstr "högsta UV-index"
 
 #: wp-forecast-show.php:468
-#, fuzzy
 msgid "Night"
-msgstr "natt"
+msgstr "Natt"
 
 #: wp-forecast-show.php:534
 msgid "max. UV-Index"
-msgstr ""
+msgstr "högsta UV-index"
 
 #: wp-forecast-show.php:555 wp-forecast-show.php:556
 msgid "Less forecast..."
-msgstr "Visa mindre prognos..."
+msgstr "Mindre prognos..."
 
 #: wp-forecast-show.php:557
 msgid "More forecast..."
-msgstr "Visa mer prognos..."
+msgstr "Mer prognos..."
 
 #: wp-forecast.php:428
 #, php-format
 msgid "wp-forecast %s"
-msgstr ""
+msgstr "wp-forecast %s"
 
 #: wp-forecast.php:432
 #, php-format
 msgid "wp-forecast-uv %s"
-msgstr ""
+msgstr "wp-forecast-uv %s"
 
 #: wpf-setup.php:112
 msgid "The Weather"
-msgstr "V&auml;dret"
+msgstr "Vädret"
+
+#. Description of the plugin
+#: wp-forecast.php
+msgid ""
+"wp-forecast is a highly customizable plugin for WordPress, showing weather-"
+"data from Open-Meteo or OpenWeathermMap."
+msgstr ""
+"wp-forecast är ett mycket anpassningsbart tillägg för WordPress som visar "
+"väderdata från Open-Meteo eller OpenWeatherMap."
+
+#. Author of the plugin
+#: wp-forecast.php
+msgid "Hans Matzen"
+msgstr "Hans Matzen"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: wp-forecast.php
+msgid "http://www.tuxlog.de"
+msgstr "http://www.tuxlog.de"
+
+#. Plugin Name of the plugin
+#: wp-forecast.php
+msgid "wp-forecast"
+msgstr "wp-forecast"
+
+#: xgettextdummy.php:161
+msgid "Windy"
+msgstr "Blåsigt"
+
+#: xgettextdummy.php:160
+msgid "Warm and Humid"
+msgstr "Varmt och fuktigt"
+
+#: xgettextdummy.php:159
+msgid "Very Hot"
+msgstr "Mycket varmt"
+
+#: xgettextdummy.php:158
+msgid "Very Cold"
+msgstr "Mycket kallt"
+
+#: xgettextdummy.php:156
+msgid "Thunderstorms"
+msgstr "Åskväder"
+
+#: xgettextdummy.php:155
+msgid "Sunny"
+msgstr "Soligt"
+
+#: xgettextdummy.php:154
+msgid "Snow Showers"
+msgstr "Snöbyar"
+
+#: xgettextdummy.php:151
+msgid "Scattered Thunderstorms"
+msgstr "Spridd åska"
+
+#: xgettextdummy.php:150
+msgid "Scattered Showers"
+msgstr "Spridda skurar"
+
+#: xgettextdummy.php:149
+msgid "Rain Showers"
+msgstr "Regnskurar"
+
+#: xgettextdummy.php:147
+msgid "Partly Sunny"
+msgstr "Delvis soligt"
+
+#: xgettextdummy.php:146
+msgid "Partly Cloudy"
+msgstr "Halvklart"
+
+#: xgettextdummy.php:145
+msgid "Nowcast"
+msgstr "Nuvarande väder"
+
+#: xgettextdummy.php:144
+msgid "Mostly Sunny"
+msgstr "Mestadels soligt"
+
+#: xgettextdummy.php:143
+msgid "Mostly Cloudy"
+msgstr "Mestadels mulet"
+
+#: xgettextdummy.php:142
+msgid "Mostly Clear"
+msgstr "Mestadels klart"
+
+#: xgettextdummy.php:141
+msgid "Light Snow"
+msgstr "Lätt snöfall"
+
+#: xgettextdummy.php:140
+msgid "Increasing Clouds"
+msgstr "Tilltagande molnighet"
+
+#: xgettextdummy.php:139
+msgid "Hot and Humid"
+msgstr "Varmt och fuktigt"
+
+#: xgettextdummy.php:138
+msgid "Heavy Snow"
+msgstr "Kraftigt snöfall"
+
+#: xgettextdummy.php:137
+msgid "Heavy Rain"
+msgstr "Kraftigt regn"
+
+#: xgettextdummy.php:136
+msgid "Headline"
+msgstr "Rubrik"
+
+#: xgettextdummy.php:135
+msgid "Hazy"
+msgstr "Disigt"
+
+#: xgettextdummy.php:134
+msgid "Frozen Mix"
+msgstr "Snöblandat regn"
+
+#: xgettextdummy.php:133
+msgid "Freezing Rain"
+msgstr "Underkylt regn"
+
+#: xgettextdummy.php:132
+msgid "Freezing Drizzle"
+msgstr "Underkylt duggregn"
+
+#: xgettextdummy.php:131
+msgid "Foggy"
+msgstr "Dimmigt"
+
+#: xgettextdummy.php:129
+msgid "Flurries"
+msgstr "Lätta snöbyar"
+
+#: xgettextdummy.php:128
+msgid "Fair"
+msgstr "Vackert"
+
+#: xgettextdummy.php:126
+msgid "Cloudy"
+msgstr "Molnigt"
+
+#: xgettextdummy.php:125
+msgid "Clearing"
+msgstr "Uppklarande"
+
+#: xgettextdummy.php:124
+msgid "Clear"
+msgstr "Klart"
+
+#: xgettextdummy.php:123
+msgid "Chance of Storms"
+msgstr "Risk för åska"
+
+#: xgettextdummy.php:122
+msgid "Chance of Snow Showers"
+msgstr "Risk för snöbyar"
+
+#: xgettextdummy.php:121
+msgid "Chance of Snow"
+msgstr "Risk för snöfall"
+
+#: xgettextdummy.php:120
+msgid "Chance of Sleet "
+msgstr "Risk för snöblandat regn"
+
+#: xgettextdummy.php:119
+msgid "Chance of Rain Showers"
+msgstr "Risk för regnskurar"
+
+#: xgettextdummy.php:118
+msgid "Chance of Rain"
+msgstr "Risk för regn"
+
+#: xgettextdummy.php:117
+msgid "Chance of Light Snow"
+msgstr "Risk för lätt snöfall"
+
+#: xgettextdummy.php:116
+msgid "Chance of Frozen Mix"
+msgstr "Risk för snöblandat regn"
+
+#: xgettextdummy.php:115
+msgid "Chance of Frozen Drizzle"
+msgstr "Risk för underkylt duggregn"
+
+#: xgettextdummy.php:114
+msgid "Chance of Freezing Drizzle"
+msgstr "Risk för underkylt duggregn"
+
+#: xgettextdummy.php:113
+msgid "Chance of Flurry"
+msgstr "Risk för lätta snöbyar"
+
+#: xgettextdummy.php:112
+msgid "Chance of Drizzle"
+msgstr "Risk för duggregn"
+
+#: xgettextdummy.php:111
+msgid "Chance Snow Shower"
+msgstr "Risk för snöbyar"
+
+#: xgettextdummy.php:110
+msgid "Chance Rain Shower"
+msgstr "Risk för regnskurar"
+
+#: xgettextdummy.php:109
+msgid "Chance Freezing Rain"
+msgstr "Risk för underkylt regn"
+
+#: xgettextdummy.php:108
+msgid "Chance Freezing Drizzle"
+msgstr "Risk för underkylt duggregn"
+
+#: xgettextdummy.php:107
+msgid "50% Chance of Storms"
+msgstr "50 % risk för åska"
+
+#: xgettextdummy.php:106
+msgid "50% Chance of Snow"
+msgstr "50 % risk för snöfall"
+
+#: xgettextdummy.php:105
+msgid "50% Chance of Sleet"
+msgstr "50 % risk för snöblandat regn"
+
+#: xgettextdummy.php:104
+msgid "50% Chance of Rain"
+msgstr "50 % risk för regn"
+
+#: xgettextdummy.php:103
+msgid "50% Chance of Light Snow"
+msgstr "50 % risk för lätt snöfall"
+
+#: xgettextdummy.php:102
+msgid "50% Chance of Frozen Mix"
+msgstr "50 % risk för snöblandat regn"
+
+#: xgettextdummy.php:101
+msgid "50% Chance of Flurry"
+msgstr "50 % risk för lätta snöbyar"
+
+#: xgettextdummy.php:100
+msgid "50% Chance of Drizzle"
+msgstr "50 % risk för duggregn"
+
+#: xgettextdummy.php:99
+msgid "50% Chance Snow Shower"
+msgstr "50 % risk för snöbyar"
+
+#: xgettextdummy.php:98
+msgid "50% Chance Rain Shower"
+msgstr "50 % risk för regnskurar"
+
+#: xgettextdummy.php:97
+msgid "50% Chance Freezing Rain"
+msgstr "50 % risk för underkylt regn"
+
+#: xgettextdummy.php:96
+msgid "50% Chance Freezing Drizzle"
+msgstr "50 % risk för underkylt duggregn"
+
+#: xgettextdummy.php:95
+msgid "40% Chance of Storms"
+msgstr "40 % risk för åska"
+
+#: xgettextdummy.php:94
+msgid "40% Chance of Snow"
+msgstr "40 % risk för snöfall"
+
+#: xgettextdummy.php:93
+msgid "40% Chance of Sleet"
+msgstr "40 % risk för snöblandat regn"
+
+#: xgettextdummy.php:92
+msgid "40% Chance of Rain"
+msgstr "40 % risk för regn"
+
+#: xgettextdummy.php:91
+msgid "40% Chance of Light Snow"
+msgstr "40 % risk för lätt snöfall"
+
+#: xgettextdummy.php:90
+msgid "40% Chance of Frozen Mix"
+msgstr "40 % risk för snöblandat regn"
+
+#: xgettextdummy.php:89
+msgid "40% Chance of Flurry"
+msgstr "40 % risk för lätta snöbyar"
+
+#: xgettextdummy.php:88
+msgid "40% Chance of Drizzle"
+msgstr "40 % risk för duggregn"
+
+#: xgettextdummy.php:87
+msgid "40% Chance Snow Shower"
+msgstr "40 % risk för snöbyar"
+
+#: xgettextdummy.php:86
+msgid "40% Chance Rain Shower"
+msgstr "40 % risk för regnskurar"
+
+#: xgettextdummy.php:85
+msgid "40% Chance Frozen Mix"
+msgstr "40 % risk för snöblandat regn"
+
+#: xgettextdummy.php:84
+msgid "40% Chance Frozen Drizzle"
+msgstr "40 % risk för underkylt duggregn"
+
+#: xgettextdummy.php:83
+msgid "40% Chance Freezing Rain"
+msgstr "40 % risk för underkylt regn"
+
+#: xgettextdummy.php:82
+msgid "40% Chance Freezing Drizzle"
+msgstr "40 % risk för underkylt duggregn"
+
+#: xgettextdummy.php:81
+msgid "40% Chance Fozen Drizzle"
+msgstr "40 % risk för underkylt duggregn"
+
+#: xgettextdummy.php:80
+msgid "40% Chance Drizzle"
+msgstr "40 % risk för duggregn"
+
+#: xgettextdummy.php:79
+msgid "30% Chance of Storms"
+msgstr "30 % risk för åska"
+
+#: xgettextdummy.php:78
+msgid "30% Chance of Snow"
+msgstr "30 % risk för snöfall"
+
+#: xgettextdummy.php:77
+msgid "30% Chance of Sleet"
+msgstr "30 % risk för snöblandat regn"
+
+#: xgettextdummy.php:76
+msgid "30% Chance of Rain"
+msgstr "30 % risk för regn"
+
+#: xgettextdummy.php:75
+msgid "30% Chance of Light Snow"
+msgstr "30 % risk för lätt snöfall"
+
+#: xgettextdummy.php:74
+msgid "30% Chance of Frozen Mix"
+msgstr "30 % risk för snöblandat regn"
+
+#: xgettextdummy.php:72 xgettextdummy.php:73
+msgid "30% Chance of Flurry"
+msgstr "30 % risk för lätta snöbyar"
+
+#: xgettextdummy.php:71
+msgid "30% Chance of Drizzle"
+msgstr "30 % risk för duggregn"
+
+#: xgettextdummy.php:70
+msgid "30% Chance Snow Shower"
+msgstr "30 % risk för snöbyar"
+
+#: xgettextdummy.php:69
+msgid "30% Chance Rain Shower"
+msgstr "30 % risk för regnskurar"
+
+#: xgettextdummy.php:68
+msgid "30% Chance Frozen Mix"
+msgstr "30 % risk för snöblandat regn"
+
+#: xgettextdummy.php:67
+msgid "30% Chance Frozen Drizzle"
+msgstr "30 % risk för underkylt duggregn"
+
+#: xgettextdummy.php:66
+msgid "30% Chance Freezing Rain"
+msgstr "30 % risk för underkylt regn"
+
+#: xgettextdummy.php:65
+msgid "30% Chance Freezing Drizzle"
+msgstr "30 % risk för underkylt duggregn"
+
+#: xgettextdummy.php:64
+msgid "30% Chance Drizzle"
+msgstr "30 % risk för duggregn"
+
+#: xgettextdummy.php:63
+msgid "S"
+msgstr "S"
+
+#: xgettextdummy.php:62
+msgid "W"
+msgstr "V"
+
+#: xgettextdummy.php:61
+msgid "E"
+msgstr "O"
+
+#: xgettextdummy.php:60
+msgid "N"
+msgstr "N"
+
+#: xgettextdummy.php:59
+msgid "Sunday"
+msgstr "Söndag"
+
+#: xgettextdummy.php:58
+msgid "Saturday"
+msgstr "Lördag"
+
+#: xgettextdummy.php:57
+msgid "Friday"
+msgstr "Fredag"
+
+#: xgettextdummy.php:56
+msgid "Thursday"
+msgstr "Torsdag"
+
+#: xgettextdummy.php:55
+msgid "Wednesday"
+msgstr "Onsdag"
+
+#: xgettextdummy.php:54
+msgid "Tuesday"
+msgstr "Tisdag"
+
+#: xgettextdummy.php:53
+msgid "Monday"
+msgstr "Måndag"
+
+#: xgettextdummy.php:52
+msgid "44"
+msgstr "Mestadels mulet med snöfall"
+
+#: xgettextdummy.php:51
+msgid "43"
+msgstr "Mestadels mulet med lätta snöbyar"
+
+#: xgettextdummy.php:50
+msgid "42"
+msgstr "Mestadels mulet med åskväder"
+
+#: xgettextdummy.php:49
+msgid "41"
+msgstr "Halvklart med åskväder"
+
+#: xgettextdummy.php:48
+msgid "40"
+msgstr "Mestadels mulet med skurar"
+
+#: xgettextdummy.php:47
+msgid "39"
+msgstr "Halvklart med skurar"
+
+#: xgettextdummy.php:46
+msgid "38"
+msgstr "Mestadels mulet"
+
+#: xgettextdummy.php:45
+msgid "37"
+msgstr "Disigt månsken"
+
+#: xgettextdummy.php:44
+msgid "36"
+msgstr "Växlande molnighet"
+
+#: xgettextdummy.php:43
+msgid "35"
+msgstr "Halvklart"
+
+#: xgettextdummy.php:42
+msgid "34"
+msgstr "Mestadels klart"
+
+#: xgettextdummy.php:41
+msgid "33"
+msgstr "Klart"
+
+#: xgettextdummy.php:40
+msgid "32"
+msgstr "Blåsigt"
+
+#: xgettextdummy.php:39
+msgid "31"
+msgstr "Kallt"
+
+#: xgettextdummy.php:38
+msgid "30"
+msgstr "Varmt"
+
+#: xgettextdummy.php:37
+msgid "29"
+msgstr "Snöblandat regn"
+
+#: xgettextdummy.php:36
+msgid "26"
+msgstr "Underkylt regn"
+
+#: xgettextdummy.php:35
+msgid "25"
+msgstr "Snöblandat regn"
 
-#~ msgid "Timeout for weatherprovider connections (secs.)?"
-#~ msgstr "Timeout f&ouml;r v&auml;dertj&auml;nstanslutningar (sekunder)?"
+#: xgettextdummy.php:34
+msgid "24"
+msgstr "Is"
 
-#, fuzzy
-#~ msgid "Preselect WordPress transfer method"
-#~ msgstr "F&ouml;rhandsvald &ouml;verf&ouml;ringsmetod f&ouml;r WordPress"
+#: xgettextdummy.php:33
+msgid "23"
+msgstr "Mestadels mulet med snöfall"
 
-#~ msgid "default"
-#~ msgstr "standard"
+#: xgettextdummy.php:32
+msgid "22"
+msgstr "Snöfall"
 
-#~ msgid "flik"
-#~ msgstr "Upplevd temperatur"
+#: xgettextdummy.php:31
+msgid "21"
+msgstr "Delvis soligt med lätta snöbyar"
 
-#~ msgid "barr"
-#~ msgstr "Nuvarande tryck"
+#: xgettextdummy.php:30
+msgid "20"
+msgstr "Mestadels mulet med lätta snöbyar"
 
-#~ msgid "hmid"
-#~ msgstr "Luftfuktighet"
+#: xgettextdummy.php:29
+msgid "19"
+msgstr "Lätta snöbyar"
 
-#~ msgid "winds"
-#~ msgstr "Vindhastighet"
+#: xgettextdummy.php:28
+msgid "18"
+msgstr "Regn"
 
-#~ msgid "sunrise"
-#~ msgstr "Soluppg&aring;ng"
+#: xgettextdummy.php:27
+msgid "17"
+msgstr "Delvis soligt med åskskurar"
 
-#~ msgid "sunset"
-#~ msgstr "Solnedg&aring;ng"
+#: xgettextdummy.php:26
+msgid "16"
+msgstr "Mestadels mulet med åskskurar"
 
-#~ msgid "day"
-#~ msgstr "dag"
+#: xgettextdummy.php:25
+msgid "15"
+msgstr "Åskväder"
 
-#, fuzzy
-#~ msgid "fog"
-#~ msgstr "Dimma"
+#: xgettextdummy.php:24
+msgid "14"
+msgstr "Delvis soligt med skurar"
 
-#~ msgid "01"
-#~ msgstr "Soligt"
+#: xgettextdummy.php:23
+msgid "13"
+msgstr "Mestadels mulet med skurar"
 
-#~ msgid "02"
-#~ msgstr "Mestadels soligt"
+#: xgettextdummy.php:22
+msgid "12"
+msgstr "Skurar"
 
-#~ msgid "03"
-#~ msgstr "Delvis soligt"
+#: xgettextdummy.php:21
+msgid "11"
+msgstr "Dimma"
 
-#~ msgid "04"
-#~ msgstr "Moln ibland"
+#: xgettextdummy.php:20
+msgid "08"
+msgstr "Mulet"
 
-#~ msgid "05"
-#~ msgstr "Disigt solsken"
+#: xgettextdummy.php:19
+msgid "07"
+msgstr "Molnigt"
 
-#~ msgid "06"
-#~ msgstr "Mestadels molnigt"
+#: xgettextdummy.php:18
+msgid "06"
+msgstr "Mestadels mulet"
 
-#~ msgid "07"
-#~ msgstr "Molnigt"
+#: xgettextdummy.php:17
+msgid "05"
+msgstr "Disig sol"
 
-#~ msgid "08"
-#~ msgstr "Mulet"
+#: xgettextdummy.php:16
+msgid "04"
+msgstr "Växlande molnighet"
 
-#~ msgid "11"
-#~ msgstr "Dimma"
+#: xgettextdummy.php:15
+msgid "03"
+msgstr "Delvis soligt"
 
-#~ msgid "12"
-#~ msgstr "Skurar"
+#: xgettextdummy.php:14
+msgid "02"
+msgstr "Mestadels soligt"
 
-#~ msgid "13"
-#~ msgstr "Mestadels molnigt med skurar"
+#: xgettextdummy.php:13
+msgid "01"
+msgstr "Soligt"
 
-#~ msgid "14"
-#~ msgstr "Delvis molnigt med skurar"
+#: xgettextdummy.php:12
+msgid "loc"
+msgstr "plats"
 
-#~ msgid "15"
-#~ msgstr "&Aring;skstorm"
+#: xgettextdummy.php:157
+msgid "Unknown"
+msgstr "Okänt"
 
-#~ msgid "16"
-#~ msgstr "Mestadels molnigt med &aring;skstorm"
+msgid "Timeout for weatherprovider connections (secs.)?"
+msgstr "Tidsgräns för anslutning till vädertjänsten (sekunder)?"
 
-#~ msgid "17"
-#~ msgstr "Delvis soligt med &aring;skstorm"
+msgid "Preselect WordPress transfer method"
+msgstr "Förvald överföringsmetod i WordPress"
 
-#~ msgid "18"
-#~ msgstr "Regn"
+msgid "default"
+msgstr "standard"
 
-#~ msgid "19"
-#~ msgstr "Kastbyar"
-
-#~ msgid "20"
-#~ msgstr "Mestadels molnigt med kastbyar"
-
-#~ msgid "21"
-#~ msgstr "Delvis soligt med kastbyar"
-
-#~ msgid "22"
-#~ msgstr "Sn&ouml;"
-
-#~ msgid "23"
-#~ msgstr "Mestadels molnigt med sn&ouml;"
-
-#~ msgid "24"
-#~ msgstr "Is"
-
-#~ msgid "25"
-#~ msgstr "Sn&ouml;blandat regn"
-
-#~ msgid "26"
-#~ msgstr "Iskallt regn"
-
-#~ msgid "29"
-#~ msgstr "Regn och sn&ouml;"
-
-#~ msgid "30"
-#~ msgstr "Varmt"
-
-#~ msgid "31"
-#~ msgstr "Kallt"
-
-#~ msgid "32"
-#~ msgstr "Bl&aring;sigt"
-
-#~ msgid "33"
-#~ msgstr "Klart"
-
-#~ msgid "34"
-#~ msgstr "Mestadels klart"
-
-#~ msgid "35"
-#~ msgstr "Delvis molnigt"
-
-#~ msgid "36"
-#~ msgstr "Moln ibland"
-
-#~ msgid "37"
-#~ msgstr "Disigt m&aring;nljus"
-
-#~ msgid "38"
-#~ msgstr "Mestadels molnigt"
-
-#~ msgid "39"
-#~ msgstr "Delvis molnigt med skurar"
-
-#~ msgid "40"
-#~ msgstr "Mestadels molnigt med skurar"
-
-#~ msgid "41"
-#~ msgstr "Delvis molnigt med &aring;skstorm"
-
-#~ msgid "42"
-#~ msgstr "Mestadels molnigt med &aring;skstorm"
-
-#~ msgid "43"
-#~ msgstr "Mestadels molnigt med kastbyar"
-
-#~ msgid "44"
-#~ msgstr "Mestadels molnigt med sn&ouml;"
-
-#~ msgid "Monday"
-#~ msgstr "M&aring;ndag"
-
-#~ msgid "Tuesday"
-#~ msgstr "Tisdag"
-
-#~ msgid "Wednesday"
-#~ msgstr "Onsdag"
-
-#~ msgid "Thursday"
-#~ msgstr "Torsdag"
-
-#~ msgid "Friday"
-#~ msgstr "Fredag"
-
-#~ msgid "Saturday"
-#~ msgstr "L&ouml;rdag"
-
-#~ msgid "Sunday"
-#~ msgstr "S&ouml;ndag"
-
-#~ msgid "N"
-#~ msgstr "N"
-
-#~ msgid "E"
-#~ msgstr "O"
-
-#~ msgid "W"
-#~ msgstr "V"
-
-#~ msgid "S"
-#~ msgstr "S"
-
-#~ msgid "30% Chance Drizzle"
-#~ msgstr "30% risk f&ouml;r duggregn"
-
-#~ msgid "30% Chance Freezing Drizzle"
-#~ msgstr "30% risk f&ouml;r underkylt duggregn"
-
-#~ msgid "30% Chance Freezing Rain"
-#~ msgstr "30% risk f&ouml;r underkylt regn"
-
-#~ msgid "30% Chance Frozen Drizzle"
-#~ msgstr "30% risk f&ouml;r fryst duggregn"
-
-#~ msgid "30% Chance Frozen Mix"
-#~ msgstr "30% risk f&ouml;r fryst blandning"
-
-#~ msgid "30% Chance Rain Shower"
-#~ msgstr "30% risk f&ouml;r regnskurar"
-
-#~ msgid "30% Chance Snow Shower"
-#~ msgstr "30% risk f&ouml;r sn&ouml;fall"
-
-#~ msgid "30% Chance of Drizzle"
-#~ msgstr "30% risk f&ouml;r duggregn"
-
-#~ msgid "30% Chance of Flurry"
-#~ msgstr "30% risk f&ouml;r regnbyar"
-
-#~ msgid "30% Chance of Frozen Mix"
-#~ msgstr "30% risk f&ouml;r fryst blandning"
-
-#~ msgid "30% Chance of Light Snow"
-#~ msgstr "30% risk f&ouml;r l&auml;tt sn&ouml;fall"
-
-#~ msgid "30% Chance of Rain"
-#~ msgstr "30% risk f&ouml;r regn"
-
-#~ msgid "30% Chance of Sleet"
-#~ msgstr "30% risk f&ouml;r sn&ouml;blandat regn"
-
-#~ msgid "30% Chance of Snow"
-#~ msgstr "30% risk f&ouml;r sn&ouml;"
-
-#~ msgid "30% Chance of Storms"
-#~ msgstr "30% risk f&ouml;r storm"
-
-#~ msgid "40% Chance Drizzle"
-#~ msgstr "40% risk f&ouml;r duggregn"
-
-#~ msgid "40% Chance Fozen Drizzle"
-#~ msgstr "40% risk f&ouml;r fryst duggregn"
-
-#~ msgid "40% Chance Freezing Drizzle"
-#~ msgstr "40% risk f&ouml;r underkylt duggregn"
-
-#~ msgid "40% Chance Freezing Rain"
-#~ msgstr "40% risk f&ouml;r underkylt regn"
-
-#~ msgid "40% Chance Frozen Drizzle"
-#~ msgstr "40% risk f&ouml;r fryst duggregn"
-
-#~ msgid "40% Chance Frozen Mix"
-#~ msgstr "40% risk f&ouml;r fryst blandning"
-
-#~ msgid "40% Chance Rain Shower"
-#~ msgstr "40% risk f&ouml;r regnskurar"
-
-#~ msgid "40% Chance Snow Shower"
-#~ msgstr "40% risk f&ouml;r sn&ouml;fall"
-
-#~ msgid "40% Chance of Drizzle"
-#~ msgstr "40% risk f&ouml;r duggregn"
-
-#~ msgid "40% Chance of Flurry"
-#~ msgstr "40% risk f&ouml;r regnbyar"
-
-#~ msgid "40% Chance of Frozen Mix"
-#~ msgstr "40% risk f&ouml;r fryst blandning"
-
-#~ msgid "40% Chance of Light Snow"
-#~ msgstr "40% risk f&ouml;r l&auml;tt sn&ouml;fall"
-
-#~ msgid "40% Chance of Rain"
-#~ msgstr "40% risk f&ouml;r regn"
-
-#~ msgid "40% Chance of Sleet"
-#~ msgstr "40% risk f&ouml;r sn&ouml;blandat regn"
-
-#~ msgid "40% Chance of Snow"
-#~ msgstr "40% risk f&ouml;r sn&ouml;"
-
-#~ msgid "40% Chance of Storms"
-#~ msgstr "40% risk f&ouml;r storm"
-
-#~ msgid "50% Chance Freezing Drizzle"
-#~ msgstr "50% risk f&ouml;r underkylt duggregn"
-
-#~ msgid "50% Chance Freezing Rain"
-#~ msgstr "50% risk f&ouml;r underkylt regn"
-
-#~ msgid "50% Chance Rain Shower"
-#~ msgstr "50% risk f&ouml;r regnskurar"
-
-#~ msgid "50% Chance Snow Shower"
-#~ msgstr "50% risk f&ouml;r sn&ouml;fall"
-
-#~ msgid "50% Chance of Drizzle"
-#~ msgstr "50% risk f&ouml;r duggregn"
-
-#~ msgid "50% Chance of Flurry"
-#~ msgstr "50% risk f&ouml;r regnbyar"
-
-#~ msgid "50% Chance of Frozen Mix"
-#~ msgstr "50% risk f&ouml;r fryst blandning"
-
-#~ msgid "50% Chance of Light Snow"
-#~ msgstr "50% risk f&ouml;r l&auml;tt sn&ouml;fall"
-
-#~ msgid "50% Chance of Rain"
-#~ msgstr "50% risk f&ouml;r regn"
-
-#~ msgid "50% Chance of Sleet"
-#~ msgstr "50% risk f&ouml;r sn&ouml;blandat regn"
-
-#~ msgid "50% Chance of Snow"
-#~ msgstr "50% risk f&ouml;r sn&ouml;"
-
-#~ msgid "50% Chance of Storms"
-#~ msgstr "50% risk f&ouml;r storm"
-
-#~ msgid "Chance Freezing Drizzle"
-#~ msgstr "Risk f&ouml;r underkylt duggregn"
-
-#~ msgid "Chance Freezing Rain"
-#~ msgstr "Risk f&ouml;r underkylt regn"
-
-#~ msgid "Chance Rain Shower"
-#~ msgstr "Risk f&ouml;r regnskurar"
-
-#~ msgid "Chance Snow Shower"
-#~ msgstr "Risk f&ouml;r sn&ouml;"
-
-#~ msgid "Chance of Drizzle"
-#~ msgstr "Risk f&ouml;r duggregn"
-
-#~ msgid "Chance of Flurry"
-#~ msgstr "Risk f&ouml;r regnbyar"
-
-#~ msgid "Chance of Freezing Drizzle"
-#~ msgstr "Risk f&ouml;r underkylt duggregn"
-
-#~ msgid "Chance of Frozen Drizzle"
-#~ msgstr "Risk f&ouml;r fryst duggregn"
-
-#~ msgid "Chance of Frozen Mix"
-#~ msgstr "Risk f&ouml;r fryst blandning"
-
-#~ msgid "Chance of Light Snow"
-#~ msgstr "Risk f&ouml;r l&auml;tt sn&ouml;fall"
-
-#~ msgid "Chance of Rain"
-#~ msgstr "Risk f&ouml;r regn"
-
-#~ msgid "Chance of Rain Showers"
-#~ msgstr "Risk f&ouml;r regnskurar"
-
-#~ msgid "Chance of Sleet "
-#~ msgstr "Risk f&ouml;r sn&ouml;blandat regn"
-
-#~ msgid "Chance of Snow"
-#~ msgstr "Risk f&ouml;r sn&ouml;"
-
-#~ msgid "Chance of Snow Showers"
-#~ msgstr "Risk f&ouml;r sn&ouml;"
-
-#~ msgid "Chance of Storms"
-#~ msgstr "Risk f&ouml;r storm"
-
-#~ msgid "Clear"
-#~ msgstr "Klart"
-
-#~ msgid "Clearing"
-#~ msgstr "Uppklarnande"
-
-#~ msgid "Cloudy"
-#~ msgstr "Molnigt"
-
-#~ msgid "Fair"
-#~ msgstr "Behagligt"
-
-#~ msgid "Flurries"
-#~ msgstr "Byigt"
-
-#~ msgid "Foggy"
-#~ msgstr "Dimmigt"
-
-#~ msgid "Freezing Drizzle"
-#~ msgstr "Underkylt duggregn"
-
-#~ msgid "Frozen Mix"
-#~ msgstr "Fryst blandning"
-
-#~ msgid "Hazy"
-#~ msgstr "Disigt"
-
-#~ msgid "Headline"
-#~ msgstr "Rubrik"
-
-#~ msgid "Heavy Rain"
-#~ msgstr "Kraftigt regn"
-
-#~ msgid "Hot and Humid"
-#~ msgstr "Varmt och fuktigt"
-
-#~ msgid "Mostly Cloudy"
-#~ msgstr "Mestadels molnigt"
-
-#~ msgid "Mostly Sunny"
-#~ msgstr "Mestadels soligt"
-
-#, fuzzy
-#~ msgid "Nowcast"
-#~ msgstr "Prognos"
-
-#~ msgid "Partly Cloudy"
-#~ msgstr "Delvis molnigt"
-
-#~ msgid "Partly Sunny"
-#~ msgstr "Delvis soligt"
-
-#~ msgid "Scattered Thunderstorms"
-#~ msgstr "Spridda &aring;skv&auml;der"
-
-#, fuzzy
-#~ msgid "Sunny"
-#~ msgstr "Soligt"
-
-#~ msgid "Unknown"
-#~ msgstr "Ok&auml;nd"
-
-#~ msgid "Very Cold"
-#~ msgstr "Mycket kallt"
-
-#~ msgid "Very Hot"
-#~ msgstr "Mycket varmt"
-
-#~ msgid "Warm and Humid"
-#~ msgstr "Varmt och fuktigt"
-
-#, fuzzy
-#~ msgid "Windy"
-#~ msgstr "BlŒsigt"
-
-#, fuzzy
-#~ msgid "Press Update options to save new location and update coordinates."
-#~ msgstr "V&auml;lj Spara inst&auml;llningar f&ouml;r att spara ny plats."
-
-#, fuzzy
-#~ msgid "AccuWeather"
-#~ msgstr "V&auml;dret"
-
-#, fuzzy
-#~ msgid "Please replace german Umlaute ä,ö,ü with a, o, u in your searchterm."
-#~ msgstr ""
-#~ "Ers&auml;tt tyska/svenska tecken Ã¤, Ã¶, Ã¼ med a, o, u i din s&ouml;"
-#~ "kning."
-
-#, fuzzy
-#~ msgid "Light Precipitation"
-#~ msgstr "Kort beskrivning"
-
-#, fuzzy
-#~ msgid "Heavy Precipitation"
-#~ msgstr "Kraftigt regn"
-
-#, fuzzy
-#~ msgid "Possible Drizzle"
-#~ msgstr "Duggregn"
-
-#, fuzzy
-#~ msgid "Heavy Sleet"
-#~ msgstr "Kraftigt sn&ouml;fall"
-
-#, fuzzy
-#~ msgid "Possible Flurries"
-#~ msgstr "Byigt"
-
-#, fuzzy
-#~ msgid "Possible Light Snow"
-#~ msgstr "L&auml;tt sn&oul;fall"
-
-#, fuzzy
-#~ msgid "Humid and Partly Cloudy"
-#~ msgstr "Delvis molnigt"
-
-#, fuzzy
-#~ msgid "Possible Thunderstorms"
-#~ msgstr "&Aring;ska"
-
-#, fuzzy
-#~ msgid "Heavy Rain and Thunderstorms"
-#~ msgstr "&Aring;ska"
-
-#, fuzzy
-#~ msgid "sleet"
-#~ msgstr "Sn&ouml;blandat regn"
-
-#~ msgid "Save"
-#~ msgstr "Spara"
-
-#, fuzzy
-#~ msgid "Partner-ID"
-#~ msgstr "Partner-ID"
-
-#~ msgid "Press Update options to save new location."
-#~ msgstr "V&auml;lj Spara inst&auml;llningar f&ouml;r att spara ny plats."
-
-#~ msgid "Partner ID"
-#~ msgstr "Partner-ID"
-
-#~ msgid "Location does not exist"
-#~ msgstr "Platsen finns inte"
-
-#, fuzzy
-#~ msgid "GoogleWeather"
-#~ msgstr "V&auml;dret"
-
-#~ msgid "No locations found."
-#~ msgstr "Ingen plats hittad."
-
-#~ msgid "tmp"
-#~ msgstr "Nuvarande temperatur"
+msgid "Show safe exposure time as tooltip"
+msgstr "Visa säker exponeringstid som verktygstips"

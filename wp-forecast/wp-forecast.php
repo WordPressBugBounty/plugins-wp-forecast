@@ -3,7 +3,7 @@
  * Plugin Name: wp-forecast
  * Plugin URI: http://www.tuxlog.de
  * Description: wp-forecast is a highly customizable plugin for WordPress, showing weather-data from Open-Meteo or OpenWeathermMap.
- * Version: 10.0
+ * Version: 10.1
  * Author: Hans Matzen
  * Author URI: http://www.tuxlog.de
  * License:     GPLv2
